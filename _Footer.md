@@ -1,2 +1,5 @@
-![](https://avatars1.githubusercontent.com/u/13640255?v=3&s=460)--- [flora-iot project page](flora-iot.github.io/project) --- ![](https://s0.wp.com/wp-content/themes/vip/hackaday-2/img/logo.png) ---
-[flora-iot 2015HACKADAY PRIZE](https://hackaday.io/project/7080-flora-iot-for-all)
+---
+[PROJECT PAGE](flora-iot.github.io/project)  
+---
+[2015HACKADAY PRIZE](https://hackaday.io/project/7080-flora-iot-for-all)
+---
