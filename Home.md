@@ -1,1 +1,1 @@
-Welcome to the LoRa wiki!
+Check the pages to the right to get the information about the the hardware modules.
